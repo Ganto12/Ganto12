@@ -1,5 +1,6 @@
 # AI systems that ship and scale
 
+- **4** upstream merges in vLLM, Kubernetes Kueue and Apple MLX, each proved by a test that fails on main and passes with the fix ([list](#upstream-merges))
 - **#1** on two GPU MODE leaderboards, reached with the kernel factory: prefix sum (H100, Oct 2026) and histogram (B200, 12 Nov 2026); also #4 on B200 prefix sum at full precision (315.7 µs, 10 Nov 2026), #8 matmul (H100, Oct 2026) and #9 vector sum (H100); 35/35 Hard on LeetGPU
 - **48–250×** cheaper than frontier APIs for perceptually lossless tradeoffs: 48× vs MiniMax H3 text-to-video, 57.5–125× vs standard OpenAI image routes, 15–250× vs Seedance 2 ([write-up](inference/video_inference_cost.md))
 - **1 engine**, end to end, over a Cartesian plane of hypotheses: hook-first copy, recipes, sub-factory renders, gates and Postiz routing, closing as an immutable pack, with every output traceable
@@ -7,6 +8,17 @@
 Self-taught. I design agent-run systems: harnesses, factories and gates.
 
 Numbers are measured unless marked "about". Code lives in private repositories; full method, code walkthroughs and receipts are available in a working session.
+
+## Upstream merges
+
+| PR | Fix |
+|---|---|
+| [vLLM #69446](https://github.com/vllm-project/vllm/pull/69446) | Keep MXFP8 linear weights in FP8 on Hopper (SM90) at TP1 |
+| [vLLM #68814](https://github.com/vllm-project/vllm/pull/68814) | Swizzle MXFP8 activation scales after DP/EP dispatch for FlashInfer CUTLASS MoE |
+| [Kueue #19307](https://github.com/kubernetes-sigs/kueue/pull/19307) | Keep sampling LocalQueue usage while its ClusterQueue is inactive |
+| [MLX #5008](https://github.com/ml-explore/mlx/pull/5008) | Keep CPU JIT kernels in a per-architecture cache directory |
+
+In review: [vLLM #70439](https://github.com/vllm-project/vllm/pull/70439) (barrier for in-place MTP draft-input shift kernels) and [SGLang #53780](https://github.com/sgl-project/sglang/pull/53780) (16-byte alignment guard for tiny BF16 GEMV).
 
 ## Map
 
