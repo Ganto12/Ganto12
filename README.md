@@ -13,10 +13,10 @@ Numbers are measured unless marked "about". Code lives in private repositories; 
 
 | PR | Fix |
 |---|---|
-| [vLLM #69446](https://github.com/vllm-project/vllm/pull/69446) | Keep MXFP8 linear weights in FP8 on Hopper (SM90) at TP1 |
-| [vLLM #68814](https://github.com/vllm-project/vllm/pull/68814) | Swizzle MXFP8 activation scales after DP/EP dispatch for FlashInfer CUTLASS MoE |
-| [Kueue #19307](https://github.com/kubernetes-sigs/kueue/pull/19307) | Keep sampling LocalQueue usage while its ClusterQueue is inactive |
-| [MLX #5008](https://github.com/ml-explore/mlx/pull/5008) | Keep CPU JIT kernels in a per-architecture cache directory |
+| [vLLM&nbsp;#69446](https://github.com/vllm-project/vllm/pull/69446) | Keep MXFP8 linear weights in FP8 on Hopper (SM90) at TP1 |
+| [vLLM&nbsp;#68814](https://github.com/vllm-project/vllm/pull/68814) | Swizzle MXFP8 activation scales after DP/EP dispatch for FlashInfer CUTLASS MoE |
+| [Kueue&nbsp;#19307](https://github.com/kubernetes-sigs/kueue/pull/19307) | Keep sampling LocalQueue usage while its ClusterQueue is inactive |
+| [MLX&nbsp;#5008](https://github.com/ml-explore/mlx/pull/5008) | Keep CPU JIT kernels in a per-architecture cache directory |
 
 In review: [vLLM #70439](https://github.com/vllm-project/vllm/pull/70439) (barrier for in-place MTP draft-input shift kernels) and [SGLang #53780](https://github.com/sgl-project/sglang/pull/53780) (16-byte alignment guard for tiny BF16 GEMV).
 
