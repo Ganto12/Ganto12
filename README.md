@@ -1,6 +1,6 @@
 # AI systems that ship and scale
 
-- **#1** on NVIDIA SOL-ExecBench (B200 RMSNorm backward, 2 Dec 2026), ahead of GLM, SF Tensor, Baidu and Databricks; #8 on MoE expert computation. [Board](https://research.nvidia.com/benchmarks/sol-execbench)
+- **#1** on NVIDIA SOL-ExecBench (B200 RMSNorm backward, 2 Dec 2026), ahead of GLM, Baidu and Databricks; #8 on MoE expert computation. [Board](https://research.nvidia.com/benchmarks/sol-execbench)
 - **#1** on two GPU MODE leaderboards, reached with the kernel factory: prefix sum (H100, Oct 2026) and histogram (B200, 12 Nov 2026); also #4 on B200 prefix sum at full precision (315.7 µs, 10 Nov 2026), #8 matmul (H100, Oct 2026) and #9 vector sum (H100); 35/35 Hard on LeetGPU
 - **Upstream merges** (open-source contributions) to vLLM, Kubernetes, Apple MLX and Flash Linear Attention, each proved by a test that fails on main and passes with the fix ([list](oss/upstream_merges.md))
 - **48–250×** cheaper than frontier APIs for perceptually lossless tradeoffs: 48× vs MiniMax H3 text-to-video, 57.5–125× vs standard OpenAI image routes, 15–250× vs Seedance 2 ([write-up](inference/video_inference_cost.md))
